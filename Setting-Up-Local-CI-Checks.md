@@ -13,7 +13,7 @@ cd
 ln -s /mnt/INSERTLOCALREPOFILEPATH server  
 cd server  
 
-* This allows you to now use the command: **cd server **| To Navigate to your local repo at any time.
+* This allows you to now use the command: **cd server** | To Navigate to your local repo at any time.
 
     b. Install the requirements: pip install -r tools/requirements.txt
     c. Install luarocks luacheck locally: luarocks install luacheck --local
