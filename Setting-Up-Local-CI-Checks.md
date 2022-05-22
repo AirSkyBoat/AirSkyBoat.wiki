@@ -1,7 +1,4 @@
 # Table of Contents
-1. [Install Local WSL2 virtual Ubuntu](## Install Local WSL2 virtual Ubuntu)
-2. [Navigate to Local](## Navigate to Local LSB/ASB Server Repo and Install Requirements and luarocks and add local lua-checker)
-3. [Run CI check](## Navigate to Local LSB/ASB Server Repo and Install Requirements and luarocks and add local lua-checker)
 
 
 ## Install Local WSL2 virtual Ubuntu
