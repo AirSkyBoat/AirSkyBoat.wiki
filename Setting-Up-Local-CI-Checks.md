@@ -7,7 +7,8 @@
     6. Install additional dependents, run command: sudo apt-get install -y software-properties-common clang-format cppcheck luajit-5.1-dev luarocks mariadb-server-10.3 mariadb-client libmariadb-dev-compat python3-pip luarocks
 
 ## Navigate to Local LSB/ASB Server Repo and Install Requirements and luarocks and add local lua-checker
-    1. Navigate and save local repo's location to a 'server' var:
+    1. Navigate and save local repo's location to a 'server' var:  
+
 cd  
 ln -s /mnt/INSERTLOCALREPOFILEPATH server  
 cd server  
