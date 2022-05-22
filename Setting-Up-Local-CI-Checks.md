@@ -7,8 +7,8 @@
     3. Run the command: wsl --install
     4. Let install run then restart computer
     5. Update Ubuntu, run command: sudo apt-get update
-    6. Install additional dependents, run command:  
-sudo apt-get install -y software-properties-common clang-format cppcheck luajit-5.1-dev luarocks mariadb-server-10.3 mariadb-client libmariadb-dev-compat python3-pip luarocks
+    6. Install additional dependents, run the command shown below:  
+`sudo apt-get install -y software-properties-common clang-format cppcheck luajit-5.1-dev luarocks mariadb-server-10.3 mariadb-client libmariadb-dev-compat python3-pip luarocks`
 
 ## Navigate to Local LSB/ASB Server Repo and Install Requirements and luarocks and add local lua-checker
     1. Navigate and save local repo's location to a 'server' var: AS SHOWN BELOW
