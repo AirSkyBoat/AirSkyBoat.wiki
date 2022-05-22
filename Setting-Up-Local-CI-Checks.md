@@ -15,8 +15,8 @@ cd server
 
 * This allows you to now use the command: **cd server** | To Navigate to your local repo at any time.
 
-    b. Install the requirements: pip install -r tools/requirements.txt
-    c. Install luarocks luacheck locally: luarocks install luacheck --local
+    2. Install the requirements: pip install -r tools/requirements.txt
+    3. Install luarocks luacheck locally: luarocks install luacheck --local
 
 ## Run CI check for lua syntax warnings / errors:
     a. Ensure you are in your server local repo: cd server
