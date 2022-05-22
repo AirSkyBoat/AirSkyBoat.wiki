@@ -12,7 +12,7 @@
     3. Install luarocks luacheck locally: luarocks install luacheck --local  
 
 
-Setting up server var:
+Setting up server var:  
 cd  
 ln -s /mnt/INSERTLOCALREPOFILEPATH server  
 cd server  
