@@ -27,7 +27,9 @@ Setting up server var:
 
 ## Run CI check for lua syntax warnings / errors:
     1. Ensure you are in your server local repo: cd server
-    2. Run Commands ./tools/ci/lua.sh
+    2. Run Commands:  
+
+`./tools/ci/lua.sh`
 
 
 
