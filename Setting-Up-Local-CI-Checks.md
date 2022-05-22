@@ -19,8 +19,8 @@ cd server
 2. Install luarocks luacheck locally: luarocks install luacheck --local  
 
 ## Run CI check for lua syntax warnings / errors:
-    a. Ensure you are in your server local repo: cd server
-    b. Run Commands ./tools/ci/lua.sh
+    1. Ensure you are in your server local repo: cd server
+    2. Run Commands ./tools/ci/lua.sh
 
 
 
