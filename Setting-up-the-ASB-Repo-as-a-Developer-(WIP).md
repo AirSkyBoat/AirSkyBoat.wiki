@@ -1,19 +1,24 @@
 TODO: add detail / directions to this
 
-## Getting started
+## Create your own fork of the repo
+* On the ASB main repo, click on the "Fork" button at the top right corner
 
-1.  Create your own fork of the repo
-2.  Install necessary tools.
+![image](https://user-images.githubusercontent.com/105614059/173252501-7fe92290-2b77-4268-9e81-ce0648bd0cc2.png)
+* This should create a repo similar to:  `https://github.com/<your username here>/AirSkyBoat.git`
 
-### Required tools
-* Git - to commit/push/retrieve code from your remote 
-* MariaDB - the local database manager
-* Visual Studio 2022 (Required for system build)
-* Visual Studio Code (Great for coding tools)
+### Install required tools
+* [Git for Windows](https://gitforwindows.org/) - to commit/push/retrieve code from your remote 
+* [MariaDB](https://mariadb.org/) - storage for all of the server data
+* [Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/) (Required for system build)
+* [Visual Studio Code](https://code.visualstudio.com/) (Excellent coding environment)
 
 ### Clone your forked repo to your local machine
-3.  Create a folder on your system to house the code
-4.  Open a git-bash in the base folder and use:
+* Create a folder on your system to house the code
+* Open a git-bash in the base folder:
+
+![image](https://user-images.githubusercontent.com/105614059/173252753-746526e7-f475-435b-b009-5a610bb4f5ca.png)
+
+* In the git bash terminal, enter the following command:  
 
 `git clone --recursive https://github.com/AirSkyBoat/AirSkyBoat`
 
