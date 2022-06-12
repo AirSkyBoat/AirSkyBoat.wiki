@@ -31,9 +31,9 @@ TODO: add detail / directions to this
 
 * This will download and install MySQL Connector Python, gitpython, pyyaml, colorama and pip.  Follow this with:
 
-`py -3 dbtool.py` (or just double click on topaz\tools\dbtool.py)
+`py -3 dbtool.py` (or just double click on tools\dbtool.py)
 
 * In the new dbtool window:
 
-`"Database tpzdb (default name, change it in the .conf files if you want a different one) does not exist. Would you like to create new database: tpzdb? [y/N]" > y > Enter`
+`"Database asbdb (default name, change it in the .conf files if you want a different one) does not exist. Would you like to create new database: tpzdb? [y/N]" > y > Enter`
 
